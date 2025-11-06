@@ -2,6 +2,10 @@
 
 Servidor MCP (Model Context Protocol) para acceder a la base de conocimiento de soporte de DOOR.
 
+<a href="https://glama.ai/mcp/servers/@guillelagoria/door-support-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@guillelagoria/door-support-mcp/badge" alt="DOOR Knowledge Server MCP server" />
+</a>
+
 ## Características
 
 - 📚 Documentos de support.door.com (artículos + PDFs convertidos)
